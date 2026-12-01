@@ -1,3 +1,9 @@
+# Gardens v1 documentation archive
+
+This is the historical GitBook for Gardens v1. Treat old UI, deployment and governance instructions as historical. For current Gardens v2 guidance, see [docs.gardens.fund](https://docs.gardens.fund/). For 1Hive’s legacy Gnosis governance references, see [honey-protocol](https://github.com/1hive-llc/honey-protocol).
+
+---
+
 # Introduction
 
 Based on the [1hive](https://wiki.1hive.org/) model, Gardens is a framework for a [new kind](on-chain-governance/garden-framework/) of DAO - a [composable](additional-resources/philosophy/composability.md), [sufficiently decentralized](additional-resources/philosophy/sufficient-decentralizion.md), and [self-improving system](https://forum.1hive.org/t/together-we-thrive/1278), limited only by your community's collective imagination.
